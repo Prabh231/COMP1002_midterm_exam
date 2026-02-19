@@ -8,6 +8,7 @@
   <title>LOGIN PAGE</title>
   <link rel="stylesheet" href="style.css">
 </head>
+<body>
 <header class="page-header">
     <h1>Prabhjot Kaur</h1>
     <p class="subtitle">BASIC DETAILS</p>
@@ -15,9 +16,36 @@
     <!-- Main site navigation -->
     <nav>
       <ul class="nav-list">
-        <li><a href="#name">About</a></li>
-        <li><a href="#email">Projects</a></li>
-        <li><a href="#password">Contact</a></li>
+        <li><a href="#name">NAME</a></li>
+        <li><a href="#email">EMAIL</a></li>
+        <li><a href="#password">PASSWORD</a></li>
       </ul>
     </nav>
   </header>
+    <main>
+          <section class="page-section" id="name">
+
+        <!--full name-->
+        <label for="fullname">Full Name: </label>
+        <input type="text" name="fullname" id="fullname" placeholder="First Name" required>
+
+        <label for="lastname">Last Name: </label>
+               <input type="text" name="lastname" id="lastname" placeholder="Last Name" >
+            </section>
+           <section class="page-section" id="email">
+           
+        <!--Email-->
+        <label for="email">Email Address: </label>
+        <input type="email" name="email" id="email" placeholder="you@example.com" required>
+            </section>
+
+        <section class="page-section" id="password">
+        <!--Password-->
+        <label for="password">Password: </label>
+        <input type="password" name="password" id="password" minlength="8" placeholder="Min. 8 characters" required>
+        <!--Password Confirm-->
+        <label for="password_confirm">Confirm Password: </label>
+        <input type="password" name="password_confirm" id="password_confirm" placeholder="Retype password" required>
+        </section>
+        </main>
+    </body>
